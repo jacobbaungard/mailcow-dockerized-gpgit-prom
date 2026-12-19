@@ -1,4 +1,4 @@
-FROM ghcr.io/mailcow/dovecot:2.3.21.1-5
+FROM ghcr.io/mailcow/dovecot:2.3.21.1-6
 
 # RUN apt-get update && apt-get install -y libmail-gnupg-perl git
 RUN apk add git perl gnupg make curl
